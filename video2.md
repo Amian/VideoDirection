@@ -1,6 +1,6 @@
 # Video 2 — Higgsfield Production Doc
 ## "10 Cheap Thrift, Yard & Flea Market Finds That Sold for Fortunes"
-### Verified Edition — Final shortlist with primary sources (locked 2026-04-28)
+### Verified Edition — Final shortlist with primary sources (locked 2026-04-28) — Faceless format (revised 2026-04-28)
 
 > **What this file is.** The full timestamped script for Video 2 with every visual broken into individual clips: first-frame image prompt, image-to-video motion prompt, duration, and what's happening on screen. Every story is a documented real find purchased at a thrift store, charity shop, yard sale, garage sale, barn sale, flea market, or kept in a family closet — every one with an auction-house or major-news primary source URL. The "real archival" clips spell out exactly which image to pull from which URL. The countdown is ordered by verified sale price, so the biggest reveal is at #1.
 >
@@ -10,6 +10,13 @@
 > 3. **Andy Fields "$5 garage sale Warhol"** — Warhol Authentication Board declined to authenticate before disbanding; case is unresolved and disputed.
 >
 > Replacements: a verified 1865 Brooklyn Atlantics card (Maine yard sale → $92K), a verified Hansons charity-shop Harry Potter doodled copy (50p → £15,500), a verified N.C. Wyeth thrift-store painting ($4 → $191K), a verified Emily Carr Hamptons barn sale ($50 → C$349K), and the verified Faberge Third Imperial Egg flea market find ($14K → ~$33M) at #1.
+>
+> **Faceless format note.** This video is now produced **without an on-camera host** — no AI avatar, no human face, no synthetic person. Every section is carried by VO over thematic b-roll, hands-only POV, archival imagery, and motion graphics. The decision: an AI-generated host risks breaking viewer trust in a channel whose entire credibility argument is "every claim is sourced." All three previous host sections have been rewritten:
+> 1. **Brand beat (0:40–0:55)** — host clips replaced with a research-desk + wall-of-antiques aesthetic.
+> 2. **App mid-roll (10:30–11:00)** — host clips replaced with hands-on-phone POV at a flea-market table; the real screen recording (Clip 12.3) is unchanged.
+> 3. **Outro (13:10–13:45)** — host clips replaced with three "lesson" object beats and a slow research-desk pull-back.
+>
+> The VO in the brand beat has been changed from "I'm [Host Name]…" to "On this channel…" so it reads as channel voice. All other VO is unchanged. The canonical-host description block has been removed.
 
 ---
 
@@ -112,34 +119,33 @@
 
 ---
 
-## Brand beat — 0:40–0:55 (HOST APPEARS)
+## Brand beat — 0:40–0:55 (FACELESS — research desk + wall of antiques)
 
-**VO:** "I'm [Host Name], and on this channel we go deep on real, documented finds — the kinds of objects you might walk past in a thrift store today. Every single value on this list is verified by an auction house or court record. Sources are linked in the description."
+**VO (faceless, channel voice):** "On this channel we go deep on real, documented antique finds — the kinds of objects you might walk past in a thrift store today. Every single value on this list is verified by an auction house or court record. Sources are linked in the description."
 
 **Total section duration:** 15 sec
-**Clips:** 3 host clips
-**SFX / Music notes:** Music drops slightly under host VO. Subtle whoosh out at the end.
+**Clips:** 3 faceless b-roll clips
+**SFX / Music notes:** Music drops slightly under VO. Subtle pages-turning foley under Clip 3.1, faint loupe-tap under 3.2, soft whoosh out at the end of 3.3.
 
-> **Editor note:** Use the **canonical host description** unchanged across every host appearance in this video and across the channel. This consistency is what makes the avatar feel like one person, not ten variants. Canonical description below.
+> **Editor note — faceless rule for this whole video:** No on-camera host, no AI avatar, no recognisable person's face. Hands and forearms are fine — keep them generic (no tattoos, no jewellery, no watch face visible). Skin tone and clothing should stay neutral and consistent across all hands-only clips so the editor can intercut freely.
 
-### Canonical host description (use word-for-word in every host clip):
-
-> `A 35-year-old American man, short brown hair, neatly trimmed dark beard, wearing a dark navy crewneck sweater over a plain charcoal t-shirt, sitting at a wooden desk in a warmly lit study with a wall of antique objects and old books behind him slightly out of focus, soft directional key light from camera-left, gentle fill from a small warm desk lamp on the right, cinematic shallow depth of field, friendly trustworthy expression. 16:9.`
-
-### Clip 3.1 — Host wide establishing — **KEEP host description; image prompt below**
+### Clip 3.1 — Research desk wide, hands flipping an auction catalogue — **GENERATE**
 - **Duration:** 5 sec
-- **Image prompt:** Canonical host description above + `wide framing showing desk, books, and warm study, host turning slightly to camera as if mid-thought.`
-- **Video prompt:** `Host turns slightly toward camera, subtle blink and faint smile. 5 seconds.`
+- **What goes on screen:** A "research desk" beauty shot — a stack of fanned-out auction catalogues, an antique brass magnifier resting on the open page, an open lined notebook with handwritten notes (illegible), a warm desk lamp, a small ceramic mug. Adult hands enter from the right and flip a catalogue page.
+- **Image prompt:** `Cinematic wide overhead-angle shot of a warmly lit wooden research desk in a study, fanned-out stack of auction-catalogue-style books open to glossy plate pages, an antique brass magnifying glass resting on the open page, a leather-bound lined notebook with illegible handwritten pencil notes, a warm desk lamp glow from camera-right, a small ceramic mug, a wall of antique objects and old books slightly out of focus in the background, soft directional key light from camera-left, cinematic shallow depth of field, museum-study aesthetic. No people visible. 16:9.`
+- **Video prompt:** `Adult hands enter from the right of frame and slowly flip a catalogue page over. The lamp light shifts subtly across the new page. 5 seconds.`
 
-### Clip 3.2 — Host medium close, talking to camera — **KEEP host description**
+### Clip 3.2 — Top-down hand using a loupe on a maker's mark — **GENERATE**
 - **Duration:** 5 sec
-- **Image prompt:** Canonical host description + `medium close framing, chest up, host gesturing slightly with one hand as if mid-explanation.`
-- **Video prompt:** `Subtle hand gesture, natural blinks, faint head nod. 5 seconds.`
+- **What goes on screen:** Top-down macro of a hand holding a small jeweller's loupe over the underside of a generic blue-and-white porcelain piece on a velvet pad, fine maker's-mark-style markings just visible through the loupe.
+- **Image prompt:** `Top-down close-up of an adult hand holding a small black-and-brass jeweller's loupe over the underside of a generic blue-and-white porcelain dish resting on a dark grey velvet pad, faint generic maker's-mark-style ink markings just visible through the loupe lens, warm desk-lamp light, cinematic shallow depth of field, museum-study aesthetic. The mark is intentionally generic — no readable text, no specific dynasty or factory mark. 16:9.`
+- **Video prompt:** `The hand rotates the loupe slightly to refocus on the mark. Light shifts subtly across the porcelain. 5 seconds.`
 
-### Clip 3.3 — Host close, intent — **KEEP host description**
+### Clip 3.3 — Slow drift across a wall of antique objects — **GENERATE**
 - **Duration:** 5 sec
-- **Image prompt:** Canonical host description + `closer framing on shoulders and head, host looking directly at camera with a slight smile, slight forward lean.`
-- **Video prompt:** `Slight forward lean, soft eye-contact hold, gentle blink. 5 seconds.`
+- **What goes on screen:** Cinematic lateral drift across a "channel aesthetic" wall — open shelves with antique pottery, framed prints leaning, brass weights, an old globe, leather-bound books, a small wooden chest. Warm lamp light. Faint dust motes. No people.
+- **Image prompt:** `Cinematic medium shot of a warmly lit wall of open wooden shelves in a study, mixed antique objects in soft focus — old earthenware jars, leaning gilt-framed 19th-century prints, a small brass orrery, leather-bound books, a wooden box of old letters, a small ceramic figurine — soft directional warm lamp light, faint dust motes drifting, cinematic shallow depth of field, museum-study aesthetic. No people visible. 16:9.`
+- **Video prompt:** `Slow lateral dolly from left to right across the shelves, light shifts subtly, dust motes drift. 5 seconds.`
 
 ---
 
@@ -439,31 +445,34 @@
 
 ---
 
-## App mid-roll — 10:30–11:00 (HOST APPEARS)
+## App mid-roll — 10:30–11:00 (FACELESS — hand-and-phone POV at a flea market)
 
 **VO (verified, cliffhanger-style):** "Quick pause before the top two — because the next time you're at a yard sale or a flea market, you're going to want a tool that does the boring work for you. [App Name] lets you snap a photo of an object, identify the maker, the period, and the realistic auction range — all in about three seconds. It's free to download, and we built it specifically for the kinds of finds you've been watching. Link in the description. Now, number two."
 
 **Total section duration:** 30 sec
-**Clips:** 4
+**Clips:** 4 (all faceless — no host on camera)
+**SFX / Music notes:** Music drops slightly under VO. Faint flea-market ambience (light chatter, footsteps) under 12.1 and 12.2. Soft camera-shutter foley as the phone "captures" between 12.2 and 12.3. Light music swell in the last beat of 12.4 to push into Item #2.
 
-#### Clip 12.1 — Host wide, talking to camera — **KEEP host description**
-- **Duration:** 8 sec
-- **Image prompt:** Canonical host description + `wide framing showing desk, the host gesturing slightly toward the camera as if introducing a tool.`
-- **Video prompt:** `Slight gesture, natural blink, faint smile. 8 seconds.`
+> **Editor note:** The phone screen in Clips 12.1 and 12.2 must be **blank, off, or out of focus** at generation time — the actual app UI will be composited in post from the real screen recording (12.3). This way every channel update only needs the screen-recording clip re-shot, not the b-roll.
 
-#### Clip 12.2 — Host close, holding a phone showing the app — **KEEP host description**
-- **Duration:** 5 sec
-- **Image prompt:** Canonical host description + `medium close framing, host holding a generic modern smartphone in one hand toward the camera, the phone screen is intentionally blank / out of focus — to be replaced with a real screen recording in post.`
-- **Video prompt:** `Host tilts the phone slightly, natural blink. 5 seconds.`
+#### Clip 12.1 — Hand holding a phone over a flea-market table (8s) — **GENERATE**
+- **What goes on screen:** Over-the-shoulder POV of an adult hand holding a modern smartphone over a flea-market table loaded with mixed antiques (ceramics, brass, framed pictures, a small clock). Phone screen is blank / dark — will be composited in post.
+- **Image prompt:** `Cinematic over-the-shoulder POV shot of an adult hand holding a generic modern smartphone (screen intentionally blank and slightly out of focus, to be replaced in post) above a flea-market folding table loaded with mixed antiques — small ceramic vase, brass bell, gilt-framed small painting leaning, an old clock — warm late-morning natural light, browsers slightly out of focus in the background, cinematic shallow depth of field. No face visible — only forearm and hand. 16:9.`
+- **Video prompt:** `The hand moves the phone slowly across the tabletop as if scanning the objects. Light shifts subtly. 8 seconds.`
+
+#### Clip 12.2 — Top-down hand framing a generic teacup with the phone (5s) — **GENERATE**
+- **What goes on screen:** Top-down close shot of the same hand framing a small generic ceramic teacup on the table through the phone's camera viewfinder. Phone screen blank / dark.
+- **Image prompt:** `Top-down close-up of an adult hand holding a generic modern smartphone (screen intentionally blank, to be replaced in post) framing a small generic blue-and-white ceramic teacup on a flea-market table covered with mixed bric-à-brac, warm late-morning natural light, cinematic shallow depth of field. No face visible — only forearm and hand. The teacup is intentionally generic. 16:9.`
+- **Video prompt:** `Subtle steadying micro-movement of the hand as if lining up a photo, then a single small downward press as if capturing. 5 seconds.`
 
 #### Clip 12.3 — Real screen recording of the app on a phone (12s) — **NOT AI**
 - **What to capture:** Real screen recording of the app on a real phone. Tight loop: open camera scan → photograph a generic teacup or framed print → identification result with maker / period / value range. Cite "[App Name] — available now" in lower-third.
 - **NO AI** — real screen recording on a real device. Capture once, reuse across all videos.
 
-#### Clip 12.4 — Host close, transition into Item #2 — **KEEP host description**
-- **Duration:** 5 sec
-- **Image prompt:** Canonical host description + `closer framing, slight forward lean, intent expression.`
-- **Video prompt:** `Slight forward lean, soft eye-contact, natural blink. 5 seconds.`
+#### Clip 12.4 — Phone screen close + result, transition into Item #2 (5s) — **GENERATE**
+- **What goes on screen:** Tight close shot of the same hand tilting the phone toward the camera, screen blank / dark — the real result UI from 12.3 will be composited in. Then the hand lowers the phone slightly to reveal the next flea-market table behind it.
+- **Image prompt:** `Cinematic close shot of an adult hand tilting a generic modern smartphone (screen intentionally blank and slightly out of focus, to be replaced in post) toward the camera at a flea-market table, soft warm late-morning light, mixed antiques on the table behind in soft focus, cinematic shallow depth of field. No face visible — only forearm and hand. 16:9.`
+- **Video prompt:** `The hand tilts the phone toward camera, then lowers it slightly to reveal more of the flea-market table behind. 5 seconds.`
 
 ---
 
@@ -552,22 +561,26 @@
 
 ---
 
-## Outro — 13:10–13:45 (HOST APPEARS)
+## Outro — 13:10–13:45 (FACELESS — three lesson beats + research-desk pull-back)
 
-**VO:** "Three rules from this list, written down: search the words you *can* read; the back of the painting is more diagnostic than the front; the frame, the backing, and the dust cover are where the value usually hides. Every story in this video is sourced — every link is in the description. If you want a tool that does the boring identification work in three seconds, [App Name] is free, and the link is pinned in the comments. The next video covers ten viewer-submitted finds we tracked down with the app. Subscribe to see them. I'll see you on the next one."
+**VO:** "Three rules from this list, written down: search the words you *can* read; the back of the painting is more diagnostic than the front; the frame, the backing, and the dust cover are where the value usually hides. Every story in this video is sourced — every link is in the description. If you want a tool that does the boring identification work in three seconds, [App Name] is free, and the link is pinned in the comments. The next video covers ten viewer-submitted finds we tracked down with the app. Subscribe to see them. See you on the next one."
 
 **Total section duration:** 35 sec
-**Clips:** 3 host clips + end screen
+**Clips:** 2 faceless b-roll clips + end screen
+**SFX / Music notes:** Music swell back in under 15.1, three soft typewriter-tick foley beats timed to each lesson card text reveal. Quiet pull-back music under 15.2, 2-second outro sting on 15.3.
 
-#### Clip 15.1 — Host wide, summarising — **KEEP host description**
-- **Duration:** 12 sec
-- **Image prompt:** Canonical host description + `wide framing, gentle gesturing as if listing three points.`
-- **Video prompt:** `Three subtle hand gestures (one per point), natural blinks. 12 seconds.`
+> **Editor note:** Each of the three rules in 15.1 should be timed to one of the three object beats *and* a small lower-third lesson card that types in word-by-word in channel-gold typography. The card text is exactly: "1. SEARCH WHAT YOU CAN READ" / "2. CHECK THE BACK" / "3. CHECK THE FRAME + BACKING". The card sits in the lower third at ~30% transparency over the b-roll.
 
-#### Clip 15.2 — Host medium close, sign-off — **KEEP host description**
-- **Duration:** 8 sec
-- **Image prompt:** Canonical host description + `medium close framing, slight smile, friendly sign-off energy.`
-- **Video prompt:** `Soft smile, single nod, natural blink. 8 seconds.`
+#### Clip 15.1 — Three lesson beats — hands-only object montage (12s) — **GENERATE**
+- **What goes on screen:** A 3-shot internal cut, ~4 sec each, all hands-only, all on the same warm research-desk surface for visual continuity. The lower-third lesson card is overlaid in post.
+- **Beat A (4s) — "search what you can read":** Top-down close of a hand running a finger across a generic engraved maker's-mark on the underside of a small ornament, then the same hand typing on a phone keyboard beside it (phone screen blank, to be composited in post if useful). `Top-down close-up of an adult hand pointing to a generic engraved maker's mark on the underside of a small gold-toned ornament resting on a dark velvet pad, the same hand's other thumb resting on a generic modern smartphone with a blank screen beside the ornament, warm desk-lamp light, cinematic shallow depth of field. No face visible. The mark is intentionally generic — no readable text. 16:9.` Video: `the finger taps the engraved mark twice, then moves to the phone. 4 seconds.`
+- **Beat B (4s) — "check the back":** Top-down close of two hands gently turning a generic small framed painting face-down on the velvet pad, revealing the back of the canvas with old generic paper labels. `Top-down close-up of two adult hands gently rotating a small generic gilt-framed oil painting face-down on a dark velvet pad, revealing the wooden stretcher reverse with several aged generic paper gallery labels stuck to the back, warm desk-lamp light, cinematic shallow depth of field, museum-conservation aesthetic. No face visible. Labels are intentionally generic — no readable artist names. 16:9.` Video: `the hands tilt the frame and rotate it face-down, settling it on the pad. 4 seconds.`
+- **Beat C (4s) — "check the frame and backing":** Top-down close of a single hand carefully peeling the brown paper backing back from the reverse of a gilt frame, revealing the corner of a folded yellowed paper underneath. `Top-down close-up of an adult hand carefully peeling the brown paper backing off the reverse of a generic gilt-framed picture on a dark velvet pad, the corner of a generic folded yellowed paper just visible behind the backing, warm desk-lamp light, cinematic shallow depth of field, museum-conservation aesthetic. No face visible. 16:9.` Video: `the hand peels the brown paper backing back, revealing the corner of the folded paper underneath. 4 seconds.`
+
+#### Clip 15.2 — Slow research-desk pull-back (8s) — **GENERATE**
+- **What goes on screen:** A quiet, cinematic pull-back from the same research desk used in Clip 3.1 — fanned-out auction catalogues, brass magnifier, notebook, lamp, mug — slowly revealing more of the wall of antiques behind. Lamp light dims slightly toward the end. The end-screen tile composite (15.3) cuts in on the dim-out.
+- **Image prompt:** `Cinematic medium shot of a warmly lit wooden research desk in a study, fanned-out auction catalogues, an antique brass magnifying glass, a leather-bound notebook, a small ceramic mug, a warm desk lamp glow, a wall of antique objects and old books slightly out of focus in the background, cinematic shallow depth of field, museum-study aesthetic. No people visible. 16:9.`
+- **Video prompt:** `Slow camera pull-back from the desk, the wall of antiques behind comes more into frame, the lamp light gradually dims by the final second. 8 seconds.`
 
 #### Clip 15.3 — End screen with three tiles (15s) — built in editor.
 - Three tiles: SUBSCRIBE / NEXT VIDEO ("Viewer Submissions: 10 Finds We Tracked Down") / DOWNLOAD APP. Hold 13 seconds + 2-second outro music sting.
@@ -596,7 +609,7 @@
 
 Cold open: 1.1, 1.2, 1.3
 Hook setup: 2.1, 2.2, 2.3, 2.4, 2.5, 2.6
-Brand beat: 3.1, 3.2, 3.3 (host)
+Brand beat: 3.1, 3.2, 3.3 (faceless — research desk + wall of antiques)
 Item #10: 4.2, 4.3, 4.6
 Item #9: 5.2, 5.3, 5.6
 Item #8: 6.2, 6.3, 6.6
@@ -605,12 +618,12 @@ Item #6: 8.2, 8.3, 8.6
 Item #5: 9.2, 9.3, 9.6
 Item #4: 10.2, 10.3, 10.6
 Item #3: 11.2, 11.3, 11.6
-App mid-roll: 12.1, 12.2, 12.4 (host) — 12.3 is the screen recording
+App mid-roll: 12.1, 12.2, 12.4 (faceless — hand-and-phone POV at flea market) — 12.3 is the real screen recording
 Item #2: 13.2, 13.3, 13.6
 Item #1: 14.3, 14.4, 14.7 (14.2 reuses 1.1)
-Outro: 15.1, 15.2 (host)
+Outro: 15.1, 15.2 (faceless — three lesson beats + research-desk pull-back)
 
-**Total AI clips:** ~55 (3 cold + 6 hook + 3 brand + 30 item × 3 b-roll/macro + 3 app + 2 outro)
+**Total AI clips:** ~55 (3 cold + 6 hook + 3 brand + 30 item × 3 b-roll/macro + 3 app + 2 outro). All faceless — no on-camera host clips anywhere in this video.
 
 ### MOTION GRAPHICS (built in editor — no AI, no archival needed)
 
@@ -625,11 +638,13 @@ End screen: 15.3
 ## Pre-publish checklist
 
 - [ ] All 55 AI clips generated/regenerated at 1920×1080, 16:9
-- [ ] Canonical host description used unchanged for every host clip (3.1–3.3, 12.1, 12.2, 12.4, 15.1, 15.2)
+- [ ] **Faceless rule:** No on-camera host, no AI avatar, no recognisable person's face anywhere in the cut — verify across brand beat (3.1–3.3), app mid-roll (12.1, 12.2, 12.4) and outro (15.1, 15.2). If any clip in those slots shows a face, regenerate it.
+- [ ] Hands-only clips use generic skin tone / neutral clothing / no jewellery / no visible watch face, so they intercut cleanly across sections
+- [ ] Phone screens in 12.1, 12.2, 12.4 are blank or out of focus at generation time; the real app UI is composited in post from Clip 12.3
 - [ ] All 11 archival asset packs sourced (cold open + 10 items), primary URL recorded in source doc, on-screen caption visible ≥3 sec for each
 - [ ] All real-item shots use real photographs — never AI-generated for: real signatures, real engraver marks, real auction lot photos, real Faberge egg, real Norman Lear / Krytzer / Sparks likenesses
 - [ ] App screen recording captured on a real device, not screen-mocked
-- [ ] VO recorded in ElevenLabs at -14 LUFS, peaks below -3dBFS, with **verified facts** and **verified dollar amounts** matching this doc
+- [ ] VO recorded in ElevenLabs at -14 LUFS, peaks below -3dBFS, with **verified facts** and **verified dollar amounts** matching this doc; brand-beat VO uses "On this channel…" (no host name)
 - [ ] Captions burned in, gold highlight on item names + verified values
 - [ ] Source links in YouTube description for all 10 items + cold open + 1991-vs-2000 sale comparison for #2 (this is the most important thing for credibility — every claim is backed by a clickable source)
 - [ ] Cold open delivered in under 10 seconds, opens on motion (Clip 1.1)
